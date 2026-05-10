@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Lubna AlSultan</title>
+<meta name="description" content="Lubna AlSultan — E-commerce & Digital Strategy Consultant. Author of the first Arabic guide to online shopping. Founder of Local Brand Search. Regional Marketing Lead at Childrensalon."/>
+<meta name="keywords" content="Lubna AlSultan, لبنى السلطان, digital strategy consultant Saudi Arabia, online shopping book Arabic, Local Brand Search, AI visibility strategist, Childrensalon MENA, e-commerce consultant Riyadh"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lubna AlSultan",
+  "alternateName": "لبنى السلطان",
+  "jobTitle": "E-commerce & Digital Strategy Consultant",
+  "description": "Saudi digital marketing strategist who wrote the first Arabic guide to online shopping in 2013 and founded Local Brand Search, the first platform to classify abaya silhouettes.",
+  "knowsAbout": ["Digital Marketing", "AI Search Visibility", "E-commerce", "Generative Engine Optimization", "Brand Strategy"],
+  "nationality": "Saudi Arabian",
+  "sameAs": ["https://www.instagram.com/glitterinsaudi"],
+  "author": {"@type": "Book", "name": "Online Shopping", "inLanguage": "ar"}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Syne+Mono&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#02040A;
+  --em:#4AAD73;
+  --em-bright:#6DEBA0;
+  --em-dim:rgba(74,173,115,0.2);
+  --cream:#F0EEE8;
+  --muted:rgba(240,238,232,0.38);
+  --muted2:rgba(240,238,232,0.65);
+  --sans:'Syne',system-ui,sans-serif;
+  --mono:'Syne Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--black);
+  color:var(--cream);
+  font-family:var(--sans);
+  font-weight:400;
+  overflow-x:hidden;
+  max-width:480px;
+  margin:0 auto;
+}
+#canvas{
+  position:fixed;top:0;left:0;
+  width:100%;height:100%;
+  pointer-events:none;z-index:0;
+}
+.page{position:relative;z-index:1}
+.rule-top,.rule-bot{
+  height:1.5px;
+  background:linear-gradient(90deg,transparent,var(--em),var(--em-bright),var(--em),transparent);
+}
+
+/* HERO */
+.hero{padding:5rem 2rem 4rem;text-align:center}
+.hero-tag{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--em);margin-bottom:2.5rem}
+.hero-name{font-size:2.9rem;font-weight:800;color:#fff;line-height:1;letter-spacing:-0.02em;margin-bottom:0.4rem}
+.hero-name-ar{font-size:1rem;color:var(--muted);margin-bottom:0.8rem;direction:rtl}
+.hero-title{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--em);margin-bottom:3.5rem}
+.hero-line{font-size:1.25rem;font-weight:700;line-height:1.45;color:#fff;max-width:300px;margin:0 auto 1rem}
+.hero-line span{color:var(--em-bright)}
+.hero-sub{font-size:0.83rem;color:var(--muted2);line-height:1.85;max-width:290px;margin:0 auto 4rem}
+.scroll-hint{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:0.6rem}
+.scroll-line{width:1px;height:55px;background:linear-gradient(to bottom,var(--em),transparent);animation:sp 2.5s ease-in-out infinite}
+@keyframes sp{0%,100%{opacity:0.2;transform:scaleY(0.7)}50%{opacity:1;transform:scaleY(1)}}
+
+/* TIMELINE */
+.timeline{padding:0 2rem 2rem;position:relative}
+.t-spine{position:absolute;left:2.8rem;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,var(--em-dim) 8%,var(--em-dim) 92%,transparent)}
+.fall-gap{height:14vh;min-height:90px;display:flex;align-items:center;justify-content:center;padding-left:3.2rem}
+.fall-dots{font-family:var(--mono);font-size:0.5rem;letter-spacing:0.5rem;color:rgba(109,235,160,0.1)}
+.c-rule{width:32px;height:1px;background:linear-gradient(90deg,var(--em-dim),transparent);margin:0 0 0 3.2rem}
+.chapter{position:relative;padding:0 0 1rem 3.2rem}
+.cdot{position:absolute;left:-0.45rem;top:0.2rem;width:10px;height:10px;border-radius:50%;border:1px solid var(--em);background:var(--black)}
+.cdot::after{content:'';position:absolute;inset:2px;border-radius:50%;background:var(--em-bright);box-shadow:0 0 10px var(--em-bright),0 0 20px rgba(109,235,160,0.3)}
+.c-year{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.22em;color:var(--em);margin-bottom:0.6rem;text-transform:uppercase}
+.c-title{font-size:1.4rem;font-weight:700;color:#fff;line-height:1.15;margin-bottom:0.8rem;letter-spacing:-0.01em}
+.c-title em{font-style:normal;color:var(--em-bright)}
+.c-body{font-size:0.84rem;color:var(--muted2);line-height:1.85;margin-bottom:0.85rem}
+.c-body strong{color:var(--cream);font-weight:600}
+.hi{margin:1rem 0;padding:1rem 1.2rem;border-left:2px solid var(--em);background:rgba(109,235,160,0.05)}
+.hi p{font-size:0.78rem;color:var(--cream);line-height:1.75;font-style:italic}
+.ctag{display:inline-block;font-family:var(--mono);font-size:0.57rem;letter-spacing:0.14em;text-transform:uppercase;padding:0.28rem 0.7rem;border-radius:2px;margin-right:0.4rem;margin-top:0.3rem}
+.t-em{border:1px solid #4AAD73;color:#6DEBA0}
+.t-te{border:1px solid #14C4AC;color:#3DECD8}
+.t-lv{border:1px solid #A899E8;color:#C4B8FF}
+.t-mg{border:1px solid #E03888;color:#FF6BB0}
+.t-wh{border:1px solid rgba(240,238,232,0.2);color:var(--muted2)}
+.clink{display:inline-flex;align-items:center;gap:0.4rem;font-family:var(--mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--em);text-decoration:none;margin-top:0.8rem;border-bottom:1px solid var(--em-dim);padding-bottom:2px;transition:color 0.2s,border-color 0.2s}
+.clink:hover{color:var(--em-bright);border-color:var(--em)}
+
+/* ALICE */
+.alice-section{padding:3rem 2rem 1.5rem;text-align:center}
+.alice-border{border:1px solid rgba(255,255,255,0.06);padding:2.5rem 2rem;background:rgba(255,255,255,0.02)}
+.alice-quote{font-family:var(--mono);font-size:0.72rem;line-height:1.9;color:var(--muted2);font-style:italic;letter-spacing:0.04em;margin-bottom:1rem}
+.alice-attr{font-family:var(--mono);font-size:0.55rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted)}
+
+/* EMAIL FORM */
+.contact-section{padding:2.5rem 2rem 5rem}
+.contact-eyebrow{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:0.8rem}
+.contact-rule{width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--em),transparent);margin:0 auto 2.5rem}
+.contact-title{font-size:1.5rem;font-weight:700;color:#fff;text-align:center;margin-bottom:0.5rem;letter-spacing:-0.01em}
+.contact-title em{font-style:normal;color:var(--em-bright)}
+.contact-sub{font-size:0.8rem;color:var(--muted2);text-align:center;margin-bottom:2rem;line-height:1.7}
+
+.form-group{margin-bottom:1.4rem}
+.form-group label{display:block;font-family:var(--mono);font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:0.5rem}
+.form-group input,
+.form-group textarea{
+  width:100%;
+  background:transparent;
+  border:none;
+  border-bottom:1px solid rgba(240,238,232,0.12);
+  color:var(--cream);
+  font-family:var(--sans);
+  font-size:0.88rem;
+  font-weight:400;
+  padding:0.6rem 0;
+  outline:none;
+  transition:border-color 0.2s;
+  appearance:none;
+}
+.form-group input:focus,
+.form-group textarea:focus{border-bottom-color:var(--em)}
+.form-group textarea{resize:vertical;min-height:100px}
+.form-group input::placeholder,
+.form-group textarea::placeholder{color:rgba(240,238,232,0.18);font-size:0.82rem}
+
+.submit-btn{
+  width:100%;
+  background:transparent;
+  border:1px solid rgba(240,238,232,0.2);
+  color:var(--cream);
+  font-family:var(--sans);
+  font-size:0.78rem;
+  font-weight:600;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  padding:1rem;
+  cursor:pointer;
+  margin-top:0.5rem;
+  transition:border-color 0.2s,color 0.2s;
+}
+.submit-btn:hover{border-color:var(--em);color:var(--em-bright)}
+
+.form-success{
+  display:none;
+  text-align:center;
+  padding:2.5rem;
+  border:1px solid var(--em-dim);
+}
+.form-success.visible{display:block}
+.form-success p{font-family:var(--mono);font-size:0.8rem;color:var(--em-bright);letter-spacing:0.1em;line-height:1.8}
+
+.footer-mini{text-align:center;padding:1.2rem;font-family:var(--mono);font-size:0.5rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(240,238,232,0.1)}
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div class="page">
+<div class="rule-top"></div>
+
+<section class="hero">
+  <div class="hero-tag">Riyadh, Saudi Arabia</div>
+  <h1 class="hero-name">Lubna AlSultan</h1>
+  <p class="hero-name-ar">لبنى السلطان</p>
+  <p class="hero-title">E-commerce &amp; Digital Strategy Consultant</p>
+  <p class="hero-line">I saw e-commerce coming <span>in 2013.</span><br/>I see AI coming <span>now.</span></p>
+  <p class="hero-sub">I don't wait for trends to arrive. I build before the map exists — then I help others find their way.</p>
+  <div class="scroll-hint">
+    <span>fall down</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<div class="timeline">
+  <div class="t-spine"></div>
+
+  <div class="chapter">
+    <div class="cdot"></div>
+    <div class="c-year">2013 — The beginning</div>
+    <h2 class="c-title"><em>Online Shopping</em></h2>
+    <p class="c-body">While everyone was still figuring out whether the internet was a trend, I wrote the <strong>first Arabic guide to online shopping</strong> — published by Al-Dar Al-Arabiya Lil-Ulum, carried by Jarir, and available on Amazon Kindle. It became a bestseller.</p>
+    <p class="c-body">I wasn't a tech person. I was a curious person. And curiosity, it turns out, is the only compass you need.</p>
+    <div class="hi"><p>"التسوق عبر الإنترنت" — the book that started it all. Written before online shopping was mainstream in the Arab world.</p></div>
+    <span class="ctag t-em">Author</span>
+  </div>
+
+  <div class="fall-gap"><span class="fall-dots">· · · · · · ·</span></div>
+  <div class="c-rule"></div>
+
+  <div class="chapter">
+    <div class="cdot"></div>
+    <div class="c-year">2014 — Present</div>
+    <h2 class="c-title">Childrensalon <em>GCC</em></h2>
+    <p class="c-body">A year after the book, one of the world's leading luxury children's fashion retailers came calling. I joined <strong>Childrensalon</strong> — working directly with founder and CEO Michele Harrison Smith — and built the brand's entire Middle East presence from the ground up.</p>
+    <p class="c-body">Arabic social strategy. Eid campaigns. BNPL payment solutions. Partnerships with local banks, designers and influencers. And when I saw the opportunity — I helped open a <strong>warehouse in Dubai</strong>, unlocking same-day UAE delivery and next-day shipping across Saudi Arabia.</p>
+    <span class="ctag t-te">Regional Marketing Lead — MENA</span>
+    <a class="clink" href="https://www.childrensalon.com/about-us/" target="_blank" rel="noopener">Visit Childrensalon →</a>
+  </div>
+
+  <div class="fall-gap"><span class="fall-dots">· · · · · · ·</span></div>
+  <div class="c-rule"></div>
+
+  <div class="chapter">
+    <div class="cdot"></div>
+    <div class="c-year">In parallel — Local brands</div>
+    <h2 class="c-title">Behind the <em>scenes</em></h2>
+    <p class="c-body">Alongside a decade at Childrensalon, I quietly helped local Saudi businesses do what most agencies couldn't — truly understand their audience, redefine their identity, and build an online presence that actually converts.</p>
+    <p class="c-body">Rebrands. E-commerce builds. Digital strategies built from scratch. <strong>No names here</strong> — but the results speak for themselves.</p>
+    <span class="ctag t-wh">Freelance Strategy &amp; Brand</span>
+  </div>
+
+  <div class="fall-gap"><span class="fall-dots">· · · · · · ·</span></div>
+  <div class="c-rule"></div>
+
+  <div class="chapter">
+    <div class="cdot"></div>
+    <div class="c-year">Now — The platform</div>
+    <h2 class="c-title">Local Brand <em>Search</em></h2>
+    <p class="c-body">The region needed a place to discover local brands the way they deserve to be discovered. So I built one. <strong>LBS is the first Arabic search engine and directory for local businesses</strong> — and the only platform in the world to classify abaya silhouettes and define their terminology.</p>
+    <div class="hi"><p>First platform globally to classify abayas by silhouette — bisht, kaloush, farasha and beyond. Built on deep cultural knowledge, not guesswork.</p></div>
+    <span class="ctag t-lv">Founder</span>
+    <a class="clink" href="YOUR_LBS_URL_HERE" target="_blank" rel="noopener">Explore LBS →</a>
+  </div>
+
+  <div class="fall-gap"><span class="fall-dots">· · · · · · ·</span></div>
+  <div class="c-rule"></div>
+
+  <div class="chapter">
+    <div class="cdot"></div>
+    <div class="c-year">Next — The shift</div>
+    <h2 class="c-title">Visible <em>in AI</em></h2>
+    <p class="c-body">Search is changing again. ChatGPT, Perplexity, Gemini — these are where your customers are asking questions now. And most local businesses are completely invisible to them.</p>
+    <p class="c-body">I help businesses appear in AI search results before their competitors realize it matters. <strong>The window is open. For now.</strong></p>
+    <span class="ctag t-mg">AI Visibility Strategy</span>
+    <a class="clink" href="YOUR_AI_APP_URL_HERE" target="_blank" rel="noopener">Work with me →</a>
+  </div>
+
+</div>
+
+<!-- ALICE -->
+<div class="alice-section">
+  <div class="alice-border">
+    <p class="alice-quote">"Curiouser and curiouser."<br/><br/>It's not a children's story.<br/>It's a reminder that the ones who follow their curiosity<br/>— even when no one else understands why —<br/>are the ones who find the most interesting worlds.</p>
+    <p class="alice-attr">— inspired by Lewis Carroll, Alice in Wonderland</p>
+  </div>
+</div>
+
+<!-- EMAIL FORM -->
+<div class="contact-section">
+  <p class="contact-eyebrow">Get in touch</p>
+  <div class="contact-rule"></div>
+  <h2 class="contact-title"><em>Email</em> me</h2>
+  <p class="contact-sub">Have a project, a question, or just a curious idea? I read every message.</p>
+
+  <form id="contactForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+    <input type="hidden" name="_replyto" value="lubnaalsultan@gmail.com"/>
+    <input type="hidden" name="_subject" value="New message from your website"/>
+
+    <div class="form-group">
+      <label for="fname">Your name</label>
+      <input type="text" id="fname" name="name" placeholder="Sarah Al-Rashid" required/>
+    </div>
+
+    <div class="form-group">
+      <label for="femail">Your email</label>
+      <input type="email" id="femail" name="email" placeholder="sarah@example.com" required/>
+    </div>
+
+    <div class="form-group">
+      <label for="fmsg">Your message</label>
+      <textarea id="fmsg" name="message" placeholder="Tell me what you're working on..." required></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">Send message →</button>
+  </form>
+
+  <div class="form-success" id="formSuccess">
+    <p>Thank you.<br/>I'll be back in touch soon.</p>
+  </div>
+</div>
+
+<div style="text-align:center;padding:0 2rem 3rem">
+  <a href="faq.html" style="font-family:'Syne Mono',monospace;font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(240,238,232,0.3);text-decoration:none;border-bottom:1px solid rgba(74,173,115,0.2);padding-bottom:2px;transition:color 0.2s,border-color 0.2s" onmouseover="this.style.color='#6DEBA0';this.style.borderColor='#4AAD73'" onmouseout="this.style.color='rgba(240,238,232,0.3)';this.style.borderColor='rgba(74,173,115,0.2)'">Read the FAQ →</a>
+</div>
+<div class="rule-bot"></div>
+<div class="footer-mini">Lubna AlSultan &nbsp;·&nbsp; لبنى السلطان &nbsp;·&nbsp; Riyadh 2026</div>
+</div>
+
+<script>
+const cv=document.getElementById('canvas');
+const cx=cv.getContext('2d');
+let W,H,pts=[];
+function rsz(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight}
+rsz();window.addEventListener('resize',rsz);
+const COLS=[[109,235,160],[91,141,239],[20,196,172],[168,153,232],[224,56,136],[255,220,80],[255,120,60],[255,255,255],[80,200,255],[200,100,255]];
+class P{
+  reset(init){
+    this.x=Math.random()*W;
+    this.y=init?Math.random()*H:-20;
+    this.sz=Math.random()*4+0.8;
+    this.vy=Math.random()*0.7+0.25;
+    this.vx=(Math.random()-0.5)*0.35;
+    const c=COLS[Math.floor(Math.random()*COLS.length)];
+    this.r=c[0];this.g=c[1];this.b=c[2];
+    this.baseOp=Math.random()*0.55+0.15;
+    this.op=this.baseOp;
+    this.petal=Math.random()>0.5;
+    this.star=Math.random()>0.75;
+    this.rot=Math.random()*Math.PI*2;
+    this.rotV=(Math.random()-0.5)*0.025;
+    this.sw=Math.random()*1.1;
+    this.swO=Math.random()*Math.PI*2;
+    this.t=Math.random()*200;
+    this.ts=0.03+Math.random()*0.04;
+  }
+  constructor(){this.reset(true)}
+  update(){
+    this.t++;
+    this.y+=this.vy;
+    this.x+=this.vx+Math.sin(this.t*0.02+this.swO)*this.sw*0.1;
+    this.rot+=this.rotV;
+    this.op=this.baseOp*(0.6+0.4*Math.sin(this.t*this.ts));
+    if(this.y>H+20)this.reset(false);
+  }
+  draw(){
+    cx.save();cx.globalAlpha=this.op;
+    cx.translate(this.x,this.y);cx.rotate(this.rot);
+    cx.fillStyle=`rgb(${this.r},${this.g},${this.b})`;
+    if(this.star&&this.sz>2){
+      const s=this.sz,sp=s*2.2;
+      cx.beginPath();
+      for(let i=0;i<5;i++){
+        const a=i*Math.PI*2/5-Math.PI/2,ai=a+Math.PI/5;
+        i===0?cx.moveTo(Math.cos(a)*sp,Math.sin(a)*sp):cx.lineTo(Math.cos(a)*sp,Math.sin(a)*sp);
+        cx.lineTo(Math.cos(ai)*s*0.9,Math.sin(ai)*s*0.9);
+      }
+      cx.closePath();cx.fill();
+    } else if(this.petal){
+      cx.beginPath();cx.ellipse(0,0,this.sz*2,this.sz*0.6,0,0,Math.PI*2);cx.fill();
+    } else {
+      cx.beginPath();cx.arc(0,0,this.sz,0,Math.PI*2);cx.fill();
+    }
+    cx.restore();
+  }
+}
+for(let i=0;i<160;i++)pts.push(new P());
+function anim(){
+  cx.clearRect(0,0,W,H);
+  cx.fillStyle='rgba(2,4,10,0.2)';cx.fillRect(0,0,W,H);
+  pts.forEach(p=>{p.update();p.draw()});
+  requestAnimationFrame(anim);
+}
+anim();
+
+document.getElementById('contactForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const data=new FormData(this);
+  try{
+    const res=await fetch(this.action,{method:'POST',body:data,headers:{'Accept':'application/json'}});
+    if(res.ok){
+      this.style.display='none';
+      document.getElementById('formSuccess').classList.add('visible');
+    }
+  }catch(err){console.error(err)}
+});
+</script>
+</body>
+</html>
